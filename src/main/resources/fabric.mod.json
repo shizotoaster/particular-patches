@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "particular-patches",
+	"version": "${version}",
+	"name": "Particular Patches",
+	"description": "A collection of bug fixes and mod compatibility patches for Particular",
+	"authors": [
+		"FOSStoaster",
+		"Callisto95",
+		"HyperSpeeed"
+	],
+	"contact": {
+		"sources": "https://github.com/shizotoaster/particular-patches"
+	},
+	"license": "LGPLv3",
+	"icon": "assets/particular-patches/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"mixinsquared": [
+			"rocks.fosstoaster.particularpatches.ParticularMixinCanceller"
+		]
+	},
+	"mixins": [
+		"particular-patches.mixins.json"
+	],
+	"depends": {
+		"particular": ">=1.1.1"
+	}
+}
